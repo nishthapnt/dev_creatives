@@ -1,8 +1,11 @@
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Categories from "./components/Categories";
 import Contact from "./components/Contact";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import Smartphones from "./components/Smartphones";
+
 
 function App() {
   return (
@@ -24,8 +27,17 @@ function App() {
 
     {/* Content */}
     <div className="relative z-10">
+      
+    <BrowserRouter>
       <Navbar />
+      <Routes>
+        
+        <Route path="/smartphones" element={<Smartphones />} />
+      </Routes>
+    </BrowserRouter>
+     
       <Hero />
+      
       <Categories/>
       <Contact/>
       <Footer/>
