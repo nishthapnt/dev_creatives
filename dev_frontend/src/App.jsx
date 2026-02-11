@@ -1,6 +1,8 @@
 import Categories from "./components/Categories";
+import Contact from "./components/Contact";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
 
 function App() {
   return (
@@ -25,6 +27,8 @@ function App() {
       <Navbar />
       <Hero />
       <Categories/>
+      <Contact/>
+      <Footer/>
     </div>
 
   </div>

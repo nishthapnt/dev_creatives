@@ -1,6 +1,6 @@
 export default function Navbar() {
   return (
-    <nav className="bg-transparent text-white px-8 py-4 shadow-md">
+    <nav className="bg-black/50 text-white px-8 py-4 shadow-md">
       <div className="flex justify-between items-center max-w-7xl mx-auto">
         
         {/* Logo / Store Name */}
@@ -20,6 +20,10 @@ export default function Navbar() {
 
           <a href="#accessories" className="hover:text-gray-400 transition">
             Accessories
+          </a>
+
+          <a href="#about" className="hover:text-gray-400 transition">
+            About Us
           </a>
         </div>
 

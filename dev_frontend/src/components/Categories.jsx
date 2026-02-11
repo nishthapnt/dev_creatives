@@ -20,7 +20,7 @@ export default function Categories() {
             </div>
   
             <div className="border border-black py-10 rounded-lg hover:bg-black hover:text-white transition duration-300 cursor-pointer">
-              <h3 className="text-xl font-semibold">Accessories</h3>
+              <h3 className="text-xl font-semibold">Accessories & more</h3>
             </div>
   
             <div className="border border-black py-10 rounded-lg hover:bg-black hover:text-white transition duration-300 cursor-pointer">

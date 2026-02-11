@@ -4,7 +4,7 @@ export default function Hero() {
       <div className="text-center max-w-4xl">
         
         {/* Main Heading */}
-        <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-6">
+        <h1 className="text-4xl md:text-7xl font-bold leading-tight mb-6">
           Official Samsung Store & Authorized Service Center
         </h1>
 
